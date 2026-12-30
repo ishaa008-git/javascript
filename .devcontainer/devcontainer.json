@@ -1,4 +1,7 @@
 {
     "name": "JavaScript",
-    "image": "mcr.microsoft.com/devcontainers/javascript-node:22"
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+    "features": {
+        "ghcr.io/devcontainers/features/git-lfs:1": {}
+    }
 }
